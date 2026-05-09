@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix – Watch TV Shows Online, Watch Movies Online</title>
+  <meta name="description" content="Watch Netflix movies & TV shows online or stream right to your smart TV, game console, PC, Mac, mobile, tablet, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="#" class="nav-logo">
+        <svg viewBox="0 0 111 30" class="logo-svg" aria-label="Netflux">
+          <path d="M105.06 14.28L111 30c-1.75-.25-3.499-.563-5.28-.845l-3.345-8.569-3.437 7.969c-1.7-.24-3.389-.494-5.076-.745l6.054-13.972L94.545 0h5.445l3.052 7.88 3.178-7.88h5.482L105.06 14.28zM90.4 0h-5.1v27.016c1.67.1 3.35.2 5.1.301V0zm-10.2 0H65.1v5.1h5.1v21.516c1.7.1 3.35.2 5.1.351V5.1h5.1l-.1-5.1zM49.05 17.664V0h-5.1v27.816c3.4.2 6.75.4 10.2.6V23.3l-5.1-5.636zm-.1-12.564V0h-5.1v27.816l5.1-5.636v-17.08zM26.1 5.1h5.1v23.166l5.1.25V0H21v5.1h5.1zm-15.3 5.9c-.1 5.9 0 11.6-.2 17.5-.05.8-.3 1.75-.75 2.45-.45.75-1.05 1.3-1.8 1.6H3c-.75-.3-1.35-.85-1.8-1.6-.45-.7-.7-1.65-.75-2.45C.25 22.6.3 16.9.2 11c-.05-5.9 0-3.35 0-11H5.1V11h5.7z" fill="#E50914"/>
+        </svg>
+        <span class="logo-text">NETFLIX</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#" class="nav-link">TV Shows</a></li>
+        <li><a href="#" class="nav-link">Movies</a></li>
+        <li><a href="#" class="nav-link">New & Popular</a></li>
+        <li><a href="#" class="nav-link">My List</a></li>
+        <li><a href="#" class="nav-link">Browse by Languages</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <button class="nav-icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </button>
+      <div class="search-bar" id="searchBar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" placeholder="Titles, people, genres" id="searchInput" />
+      </div>
+      <button class="nav-icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="notif-badge">3</span>
+      </button>
+      <div class="nav-profile" id="profileBtn">
+        <img src="https://i.pravatar.cc/40?img=7" alt="Profile" class="profile-avatar" />
+        <svg class="caret" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg>
+        <div class="profile-dropdown" id="profileDropdown">
+          <div class="profile-item"><img src="https://i.pravatar.cc/32?img=7" alt=""/><span>User 1</span></div>
+          <div class="profile-item"><img src="https://i.pravatar.cc/32?img=12" alt=""/><span>Kids</span></div>
+          <div class="dropdown-divider"></div>
+          <a href="#">Manage Profiles</a>
+          <a href="#">Account</a>
+          <a href="#">Help Center</a>
+          <div class="dropdown-divider"></div>
+          <a href="#">Sign out of Netflix</a>
+        </div>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg">
+      <img src="images/Screenshot 2026-05-09 150548.png" alt="Featured Movie" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content" id="heroContent">
+      <div class="hero-badge">
+        <span class="badge-netflux">N</span> <span>SERIES</span>
+      </div>
+      <h1 class="hero-title" id="heroTitle">Stranger Things</h1>
+      <div class="hero-meta">
+        <span class="meta-rating">⭐ 8.7</span>
+        <span class="meta-year">2023</span>
+        <span class="meta-tag">TV-14</span>
+        <span class="meta-tag">4 Seasons</span>
+        <span class="meta-tag">Sci-Fi</span>
+      </div>
+      <p class="hero-desc" id="heroDesc">When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl in a world of upside-down dimensions.</p>
+      <div class="hero-actions">
+        <button class="btn-play" id="playBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Play
+        </button>
+        <button class="btn-info" id="moreInfoBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          More Info
+        </button>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="maturity-rating">
+        <span class="maturity-badge">TV-14</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <section class="filter-bar" id="filterBar">
+    <div class="filter-section">
+      <span class="filter-label">Categories:</span>
+      <div class="filter-chips" id="categoryChips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="action">Action</button>
+        <button class="chip" data-filter="drama">Drama</button>
+        <button class="chip" data-filter="comedy">Comedy</button>
+        <button class="chip" data-filter="thriller">Thriller</button>
+        <button class="chip" data-filter="sci-fi">Sci-Fi</button>
+        <button class="chip" data-filter="horror">Horror</button>
+        <button class="chip" data-filter="romance">Romance</button>
+        <button class="chip" data-filter="documentary">Documentary</button>
+        <button class="chip" data-filter="animation">Animation</button>
+      </div>
+    </div>
+    <div class="filter-section">
+      <span class="filter-label">Region:</span>
+      <div class="filter-chips" id="regionChips">
+        <button class="chip region-chip active" data-region="global">🌍 Global</button>
+        <button class="chip region-chip" data-region="us">🇺🇸 US</button>
+        <button class="chip region-chip" data-region="uk">🇬🇧 UK</button>
+        <button class="chip region-chip" data-region="india">🇮🇳 India</button>
+        <button class="chip region-chip" data-region="telugu">🎬 South India</button>
+        <button class="chip region-chip" data-region="japan">🇯🇵 Japan</button>
+        <button class="chip region-chip" data-region="spain">🇪🇸 Spain</button>
+        <button class="chip region-chip" data-region="france">🇫🇷 France</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content" id="mainContent">
+
+    <!-- Trending Now -->
+    <section class="movie-section" data-section="trending">
+      <div class="section-header">
+        <h2 class="section-title">Trending Now <span class="trending-badge">🔥</span></h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="trendingCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- Top 10 -->
+    <section class="movie-section" data-section="top10">
+      <div class="section-header">
+        <h2 class="section-title">Top 10 in Your Country <span class="top10-badge">TOP 10</span></h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="top10Carousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- Continue Watching -->
+    <section class="movie-section" data-section="continue">
+      <div class="section-header">
+        <h2 class="section-title">Continue Watching</h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="continueCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- New Releases -->
+    <section class="movie-section" data-section="new">
+      <div class="section-header">
+        <h2 class="section-title">New Releases <span class="new-badge">NEW</span></h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="newCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- Indian Web Series -->
+    <section class="movie-section" data-section="indianseries">
+      <div class="section-header">
+        <h2 class="section-title">🇮🇳 Indian Web Series</h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="indianSeriesCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- South Indian Cinema -->
+    <section class="movie-section" data-section="southindian">
+      <div class="section-header">
+        <h2 class="section-title">🎬 South Indian Blockbusters</h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="southIndianCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- Bollywood -->
+    <section class="movie-section" data-section="bollywood">
+      <div class="section-header">
+        <h2 class="section-title">🇮🇳 Bollywood Hits</h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="bollywoodCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+    <!-- Award Winners -->
+    <section class="movie-section" data-section="award">
+      <div class="section-header">
+        <h2 class="section-title">🏆 Award-Winning Films</h2>
+        <a href="#" class="see-all">See All <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg></button>
+        <div class="carousel" id="awardCarousel"></div>
+        <button class="carousel-btn next" aria-label="Next"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MOVIE MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="movieModal">
+      <button class="modal-close" id="modalClose">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+      <div class="modal-hero">
+        <img src="" alt="" id="modalImg" class="modal-hero-img" />
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-hero-content">
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-actions">
+            <button class="btn-play sm">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Play
+            </button>
+            <button class="modal-icon-btn" id="modalMyList" title="Add to My List">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <button class="modal-icon-btn" title="Like">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-info">
+          <div class="modal-meta">
+            <span class="modal-match" id="modalMatch"></span>
+            <span class="modal-year" id="modalYear"></span>
+            <span class="modal-rating" id="modalRating"></span>
+            <span class="modal-duration" id="modalDuration"></span>
+          </div>
+          <p class="modal-desc" id="modalDesc"></p>
+        </div>
+        <div class="modal-tags">
+          <div class="modal-tag-row"><span class="tag-label">Cast:</span><span id="modalCast"></span></div>
+          <div class="modal-tag-row"><span class="tag-label">Genres:</span><span id="modalGenres"></span></div>
+          <div class="modal-tag-row"><span class="tag-label">This show is:</span><span id="modalTags"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#141414"/></svg>
+        </a>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <a href="#">Audio Description</a>
+          <a href="#">Investor Relations</a>
+          <a href="#">Legal Notices</a>
+        </div>
+        <div class="footer-col">
+          <a href="#">Help Center</a>
+          <a href="#">Jobs</a>
+          <a href="#">Cookie Preferences</a>
+        </div>
+        <div class="footer-col">
+          <a href="#">Gift Cards</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Corporate Information</a>
+        </div>
+        <div class="footer-col">
+          <a href="#">Media Center</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="language-select">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <select>
+            <option>English</option>
+            <option>हिन्दी</option>
+            <option>한국어</option>
+            <option>日本語</option>
+            <option>Español</option>
+            <option>Français</option>
+          </select>
+        </div>
+        <p class="footer-copyright">© 2026 Netflix. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div class="video-overlay" id="videoOverlay">
+    <div class="video-player">
+      <button class="video-close" id="videoClose">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+      <div class="video-placeholder">
+        <div class="video-play-icon">▶</div>
+        <p class="video-title-display" id="videoTitle"></p>
+        <p class="video-sub">Streaming would begin here in a real application</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
